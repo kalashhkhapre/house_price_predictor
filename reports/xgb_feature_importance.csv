@@ -1,0 +1,26 @@
+feature,importance
+grade of the house,0.38590857
+living area,0.19965364
+waterfront present,0.10488303
+Lattitude,0.06409146
+Longitude,0.041903045
+number of views,0.040146098
+Area of the house(excluding basement),0.03437686
+living_area_renov,0.027979774
+Built Year,0.022409
+Postal Code,0.016244236
+lot area,0.011349704
+condition of the house,0.009609499
+number of bathrooms,0.009577085
+Renovation Year,0.008776375
+lot_area_renov,0.0063016457
+Area of the basement,0.0059504174
+Distance from the airport,0.00333087
+Number of schools nearby,0.0030106546
+number of floors,0.0024018663
+number of bedrooms,0.0020962108
+house_age,0.0
+total_area,0.0
+total_rooms,0.0
+quality_score,0.0
+has_schools_nearby,0.0
